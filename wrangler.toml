@@ -1,0 +1,16 @@
+name = "ilink-chat"
+main = "src/worker.js"
+compatibility_date = "2024-12-01"
+account_id = "f73aa2156eb5c37924ce303380709db1"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "e8a34046c4284e7083990d804ce80e7e"
+
+# 自定义域名（部署后如需绑定在 stellfire.us.ci 下的子域名，取消注释并调整）
+# [routes]
+# pattern = "ilink.stellfire.us.ci"
+# custom_domain = true
+
+[observability]
+enabled = true
