@@ -3,3 +3,6 @@ node_modules/
 .dev.vars
 *.log
 .DS_Store
+# 含部署凭据/临时文件，不入库
+deploy-v2.sh
+/tmp/
